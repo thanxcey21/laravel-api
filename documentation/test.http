@@ -1,0 +1,38 @@
+### GET all products
+GET http://127.0.0.1:8000/api/products
+Accept: application/json
+
+### POST create new product
+POST http://127.0.0.1:8000/api/products
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Produk Uji Coba",
+  "price": 15000.00,
+  "stock": 10
+}
+
+### PUT update product (replace all fields)
+PUT http://127.0.0.1:8000/api/products/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Produk Diupdate",
+  "price": 20000.00,
+  "stock": 25
+}
+
+### PATCH update product (partial update)
+PATCH http://127.0.0.1:8000/api/products/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "price": 25000.00
+}
+
+### DELETE product
+DELETE http://127.0.0.1:8000/api/products/1
+Accept: application/json
